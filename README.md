@@ -6,8 +6,10 @@ I programmed this automated pallet storage system in **Siemens TIA Portal V16** 
 
 ## Factory I/O demos
 
-- [Demo 1: Loading the rack](https://github.com/Abobaker11/Automated-Warehouse/releases/download/factory-io-demo/Automated-Warehouse-1.mp4) shows pallets arriving on the infeed conveyor and the crane moving them into a mostly empty rack.
-- [Demo 2: Repeated storage cycles](https://github.com/Abobaker11/Automated-Warehouse/releases/download/factory-io-demo/Automated-Warehouse-2.mp4) shows the crane moving between the infeed and different rack positions as more slots are filled.
+Both videos show the complete pallet storage process in Factory I/O, from pallet arrival on the infeed conveyor to pickup by the stacker crane and placement in the storage rack.
+
+- [Demo 1 (MP4)](https://github.com/Abobaker11/Automated-Warehouse/releases/download/factory-io-demo/Automated-Warehouse-1.mp4)
+- [Demo 2 (MP4)](https://github.com/Abobaker11/Automated-Warehouse/releases/download/factory-io-demo/Automated-Warehouse-2.mp4)
 
 ## How to open the project
 
